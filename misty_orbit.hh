@@ -7,3 +7,5 @@ void count_minesweeper_neighbors();
 void longest_substring_without_repeat();
 void rotate_matrix_half_turn();
 void sort_by_frequency_then_value();
+void swap_nibbles_in_byte();
+void transpose_rectangular_matrix();

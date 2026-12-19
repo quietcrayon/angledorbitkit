@@ -13,6 +13,8 @@ static void run_ops() {
     longest_substring_without_repeat();
     rotate_matrix_half_turn();
     sort_by_frequency_then_value();
+    swap_nibbles_in_byte();
+    transpose_rectangular_matrix();
 }
 
 int main() {
