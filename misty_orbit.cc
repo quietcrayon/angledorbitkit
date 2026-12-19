@@ -58,3 +58,35 @@ void longest_substring_without_repeat() {
     }
     (void)best;
 }
+
+void rotate_matrix_half_turn() {
+    std::vector<int> grid = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12};
+    const int rows = 3, cols = 4;
+    int left = 0, right = rows * cols - 1;
+    while (left < right) std::swap(grid[left++], grid[right--]);
+    int weighted = 0;
+    for (int i = 0; i < rows * cols; ++i) weighted += grid[i] * (i / cols + 1);
+    int result = weighted;
+    (void)result;
+}
+
+void sort_by_frequency_then_value() {
+    std::vector<int> nums = {4, 1, 4, 2, 1, 4, 3, 2, 1, 5};
+    int freq[6] = {0};
+    for (int x : nums) ++freq[x];
+    for (std::size_t i = 1; i < nums.size(); ++i) {
+        int key = nums[i];
+        std::size_t j = i;
+        while (j > 0) {
+            int prev = nums[j - 1];
+            bool move = freq[prev] < freq[key] || (freq[prev] == freq[key] && prev < key);
+            if (!move) break;
+            nums[j] = prev;
+            --j;
+        }
+        nums[j] = key;
+    }
+    std::string out;
+    for (int x : nums) out += std::to_string(x);
+    (void)out;
+}
