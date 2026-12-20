@@ -9,12 +9,10 @@ extern "C" void calm_bridge();
 static void run_ops() {
     count_runs_above_mean();
     length_of_last_word();
-    count_minesweeper_neighbors();
     longest_substring_without_repeat();
     rotate_matrix_half_turn();
     sort_by_frequency_then_value();
     transpose_rectangular_matrix();
-    track_minimum_stack();
     remove_minimum_invalid_parentheses();
 }
 

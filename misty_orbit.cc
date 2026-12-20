@@ -24,27 +24,6 @@ void length_of_last_word() {
     (void)length;
 }
 
-void count_minesweeper_neighbors() {
-    std::vector<std::string> field = {"*....", "..*..", "....*", ".*...", "....."};
-    int rows = 5, cols = 5;
-    int total_adjacent = 0;
-    int safe_cells = 0;
-    for (int r = 0; r < rows; ++r)
-        for (int c = 0; c < cols; ++c) {
-            if (field[r][c] == '*') continue;
-            int mines = 0;
-            for (int dr = -1; dr <= 1; ++dr)
-                for (int dc = -1; dc <= 1; ++dc) {
-                    int nr = r + dr, nc = c + dc;
-                    if (nr >= 0 && nc >= 0 && nr < rows && nc < cols && field[nr][nc] == '*') mines++;
-                }
-            total_adjacent += mines;
-            if (mines == 0) safe_cells++;
-        }
-    int result = total_adjacent * 100 + safe_cells;
-    (void)result;
-}
-
 void longest_substring_without_repeat() {
     std::string s = "abcabcbb pwwkew";
     int last_seen[256];
@@ -100,23 +79,6 @@ void transpose_rectangular_matrix() {
     int checksum = 0;
     for (std::size_t r = 0; r < cols; ++r) checksum += t[r].front() * static_cast<int>(r + 1) - t[r].back();
     int result = checksum;
-    (void)result;
-}
-
-void track_minimum_stack() {
-    std::vector<int> pushes = {5, 3, 7, 2, 2, 9, 1};
-    std::vector<int> data, mins;
-    for (int v : pushes) {
-        data.push_back(v);
-        mins.push_back(mins.empty() || v < mins.back() ? v : mins.back());
-    }
-    int observed = 0;
-    for (int pops = 0; pops < 3; ++pops) {
-        observed += mins.back();
-        data.pop_back();
-        mins.pop_back();
-    }
-    int result = observed * 10 + mins.back();
     (void)result;
 }
 
