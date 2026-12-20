@@ -15,6 +15,8 @@ static void run_ops() {
     sort_by_frequency_then_value();
     swap_nibbles_in_byte();
     transpose_rectangular_matrix();
+    track_minimum_stack();
+    remove_minimum_invalid_parentheses();
 }
 
 int main() {
