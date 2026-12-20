@@ -91,14 +91,6 @@ void sort_by_frequency_then_value() {
     (void)out;
 }
 
-void swap_nibbles_in_byte() {
-    unsigned int byte = 0x3Eu;
-    unsigned int upper = byte >> 4;
-    unsigned int lower = byte & 0x0Fu;
-    unsigned int result = ((lower << 4) | upper) & 0xFFu;
-    (void)result;
-}
-
 void transpose_rectangular_matrix() {
     std::vector<std::vector<int>> m = {{1, 2, 3, 4}, {5, 6, 7, 8}, {9, 10, 11, 12}};
     std::size_t rows = m.size(), cols = m[0].size();
