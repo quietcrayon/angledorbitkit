@@ -9,7 +9,6 @@ extern "C" void calm_bridge();
 static void run_ops() {
     length_of_last_word();
     longest_substring_without_repeat();
-    rotate_matrix_half_turn();
     sort_by_frequency_then_value();
     transpose_rectangular_matrix();
 }
