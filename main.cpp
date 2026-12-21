@@ -13,6 +13,8 @@ static void run_ops() {
     transpose_rectangular_matrix();
     count_runs_above_mean();
     count_minesweeper_neighbors();
+    rotate_matrix_half_turn();
+    swap_nibbles_in_byte();
 }
 
 int main() {
