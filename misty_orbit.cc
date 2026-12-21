@@ -1,19 +1,5 @@
 #include "misty_orbit.hh"
 
-void count_runs_above_mean() {
-    std::vector<double> series = {1, 5, 6, 2, 3, 7, 8, 9, 1, 4};
-    double mean = 0.0;
-    for (double s : series) mean += s;
-    mean /= static_cast<double>(series.size());
-    int runs = 0;
-    bool in_run = false;
-    for (double s : series) {
-        if (s > mean && !in_run) ++runs;
-        in_run = s > mean;
-    }
-    (void)runs;
-}
-
 void length_of_last_word() {
     std::string s = "   fly me   to   the moon  ";
     std::size_t end = s.size();
@@ -79,21 +65,5 @@ void transpose_rectangular_matrix() {
     int checksum = 0;
     for (std::size_t r = 0; r < cols; ++r) checksum += t[r].front() * static_cast<int>(r + 1) - t[r].back();
     int result = checksum;
-    (void)result;
-}
-
-void remove_minimum_invalid_parentheses() {
-    std::string text = "a)b(c)d(";
-    int open_count = 0;
-    int removals = 0;
-    for (char ch : text) {
-        if (ch == '(') open_count++;
-        else if (ch == ')') {
-            if (open_count > 0) open_count--;
-            else removals++;
-        }
-    }
-    removals += open_count;
-    int result = removals;
     (void)result;
 }
