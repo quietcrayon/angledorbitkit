@@ -102,11 +102,3 @@ void rotate_matrix_half_turn() {
     int result = weighted;
     (void)result;
 }
-
-void swap_nibbles_in_byte() {
-    unsigned int byte = 0x3Eu;
-    unsigned int upper = byte >> 4;
-    unsigned int lower = byte & 0x0Fu;
-    unsigned int result = ((lower << 4) | upper) & 0xFFu;
-    (void)result;
-}
