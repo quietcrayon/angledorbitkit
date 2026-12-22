@@ -12,6 +12,8 @@ static void run_ops() {
     sort_by_frequency_then_value();
     transpose_rectangular_matrix();
     rotate_matrix_half_turn();
+    count_runs_above_mean();
+    count_minesweeper_neighbors();
 }
 
 int main() {
