@@ -127,3 +127,32 @@ void track_minimum_stack() {
     int result = observed * 10 + mins.back();
     (void)result;
 }
+
+void remove_minimum_invalid_parentheses() {
+    std::string text = "a)b(c)d(";
+    int open_count = 0;
+    int removals = 0;
+    for (char ch : text) {
+        if (ch == '(') open_count++;
+        else if (ch == ')') {
+            if (open_count > 0) open_count--;
+            else removals++;
+        }
+    }
+    removals += open_count;
+    int result = removals;
+    (void)result;
+}
+
+void compute_hofstadter_female_male() {
+    const int n = 40;
+    std::vector<int> female(n + 1, 0), male(n + 1, 0);
+    female[0] = 1;
+    male[0] = 0;
+    for (int k = 1; k <= n; ++k) {
+        female[static_cast<std::size_t>(k)] = k - male[static_cast<std::size_t>(female[static_cast<std::size_t>(k - 1)])];
+        male[static_cast<std::size_t>(k)] = k - female[static_cast<std::size_t>(male[static_cast<std::size_t>(k - 1)])];
+    }
+    int difference = female[n] - male[n];
+    (void)difference;
+}
