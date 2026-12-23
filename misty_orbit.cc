@@ -143,16 +143,3 @@ void remove_minimum_invalid_parentheses() {
     int result = removals;
     (void)result;
 }
-
-void compute_hofstadter_female_male() {
-    const int n = 40;
-    std::vector<int> female(n + 1, 0), male(n + 1, 0);
-    female[0] = 1;
-    male[0] = 0;
-    for (int k = 1; k <= n; ++k) {
-        female[static_cast<std::size_t>(k)] = k - male[static_cast<std::size_t>(female[static_cast<std::size_t>(k - 1)])];
-        male[static_cast<std::size_t>(k)] = k - female[static_cast<std::size_t>(male[static_cast<std::size_t>(k - 1)])];
-    }
-    int difference = female[n] - male[n];
-    (void)difference;
-}

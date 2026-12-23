@@ -17,7 +17,6 @@ static void run_ops() {
     swap_nibbles_in_byte();
     track_minimum_stack();
     remove_minimum_invalid_parentheses();
-    compute_hofstadter_female_male();
 }
 
 int main() {

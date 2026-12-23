@@ -11,4 +11,3 @@ void count_minesweeper_neighbors();
 void swap_nibbles_in_byte();
 void track_minimum_stack();
 void remove_minimum_invalid_parentheses();
-void compute_hofstadter_female_male();
