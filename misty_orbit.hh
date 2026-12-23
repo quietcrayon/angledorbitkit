@@ -8,3 +8,5 @@ void transpose_rectangular_matrix();
 void rotate_matrix_half_turn();
 void count_runs_above_mean();
 void count_minesweeper_neighbors();
+void swap_nibbles_in_byte();
+void track_minimum_stack();

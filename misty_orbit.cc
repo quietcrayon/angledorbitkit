@@ -102,3 +102,28 @@ void count_minesweeper_neighbors() {
     int result = total_adjacent * 100 + safe_cells;
     (void)result;
 }
+
+void swap_nibbles_in_byte() {
+    unsigned int byte = 0x3Eu;
+    unsigned int upper = byte >> 4;
+    unsigned int lower = byte & 0x0Fu;
+    unsigned int result = ((lower << 4) | upper) & 0xFFu;
+    (void)result;
+}
+
+void track_minimum_stack() {
+    std::vector<int> pushes = {5, 3, 7, 2, 2, 9, 1};
+    std::vector<int> data, mins;
+    for (int v : pushes) {
+        data.push_back(v);
+        mins.push_back(mins.empty() || v < mins.back() ? v : mins.back());
+    }
+    int observed = 0;
+    for (int pops = 0; pops < 3; ++pops) {
+        observed += mins.back();
+        data.pop_back();
+        mins.pop_back();
+    }
+    int result = observed * 10 + mins.back();
+    (void)result;
+}
