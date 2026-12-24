@@ -7,5 +7,4 @@ void sort_by_frequency_then_value();
 void transpose_rectangular_matrix();
 void rotate_matrix_half_turn();
 void count_runs_above_mean();
-void track_minimum_stack();
 void remove_minimum_invalid_parentheses();

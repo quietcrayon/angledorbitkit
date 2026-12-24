@@ -13,7 +13,6 @@ static void run_ops() {
     transpose_rectangular_matrix();
     rotate_matrix_half_turn();
     count_runs_above_mean();
-    track_minimum_stack();
     remove_minimum_invalid_parentheses();
 }
 
