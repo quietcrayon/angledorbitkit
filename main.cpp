@@ -14,7 +14,6 @@ static void run_ops() {
     rotate_matrix_half_turn();
     count_runs_above_mean();
     remove_minimum_invalid_parentheses();
-    count_minesweeper_neighbors();
 }
 
 int main() {
