@@ -15,7 +15,6 @@ static void run_ops() {
     count_runs_above_mean();
     remove_minimum_invalid_parentheses();
     count_minesweeper_neighbors();
-    swap_nibbles_in_byte();
 }
 
 int main() {
