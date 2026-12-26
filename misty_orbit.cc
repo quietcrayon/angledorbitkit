@@ -118,11 +118,3 @@ void count_minesweeper_neighbors() {
     int result = total_adjacent * 100 + safe_cells;
     (void)result;
 }
-
-void swap_nibbles_in_byte() {
-    unsigned int byte = 0x3Eu;
-    unsigned int upper = byte >> 4;
-    unsigned int lower = byte & 0x0Fu;
-    unsigned int result = ((lower << 4) | upper) & 0xFFu;
-    (void)result;
-}
